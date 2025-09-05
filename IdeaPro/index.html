@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IdeaPro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav class="nav">
+    <div class="webname">IdeaPro
+        <img src="/images/logo.jpg" alt="logo">
+    </div>
+    <ul><li><a href="#">About us</a></li> 
+        <li><a href="#branch">Branch</a></li>
+       <li><a href="#contactform">Contact</a></li> 
+    </ul></nav>
+    <section id="#">
+    
+    <div class="about_section">
+        <h1>About us</h1>
+  <div class="about_inner">
+    <img src="images/about_image.jpg" alt="idea generation image">
+    <div class="about_text">
+      <h1>Ideas for Developing Projects</h1>
+      <p>IdeaPro is your go-to place when you’re overflowing with ideas but not sure what to do next.
+        <br> We know it’s tough to be motivated and still feel stuck—that’s why we built this site.
+        <br> IdeaPro gives you fresh, real project ideas in your area of interest—whether it’s any Branch in Engineering.
+                <br>We focus on you—whether you're at Dynamo or anywhere else—and help you find projects that match your curiosity and passion. 
+         <br><b>No more staring at a blank page.</b><br> 
+         With IdeaPro, inspiration is right at your fingertips: discover what excites you, learn as you build, and turn 
+        <br><i><b>“I don’t know what next” into “Here’s what I’ll do.”</i></b></p>
+    </div>
+  </div>
+</div>
+   </div></section>
+   <section id="branch">  
+  <div class="area">  
+    <h1>Select Your Interested Branch</h1>
+  </div>
+    <div class="cards">
+    <div class="card"><a href="computer_science.html">
+      <img src="images/computerscience.jpg" alt="Computer Science image">
+      <h1>Computer Science and Engineering</h1>
+      <button><a href="computer_science.html">Explore</a></button></a>
+    </div>
+    <div class="card"><a href="electronics.html">
+      <img src="images/electronics.png" alt="Electronics image">
+      <h1>Electronics Engineering</h1><br>
+      <button><a href="electronics.html">Explore</a></button></a>
+    </div>
+    <div class="card"><a href="electricals.html">
+      <img src="images/electrical.jpg" alt="Electrical image">
+      <h1>Electrical Engineering</h1><br>
+      <button><a href="electricals.html">Explore</a></button></a>
+    </div>
+    <div class="card"><a href="mechanical.html">
+      <img src="images/mechanical.jpg" alt="Mechanical image">
+      <h1>Mechanical Engineering</h1><br>
+      <button><a href="mechanical.html">Explore</a></button></a>
+    </div>
+    <div class="card"><a href="aeronautical.html">
+      <img src="images/aeronatical.jpg" alt="Aeronautical image">
+      <h1>Aeronautical Engineering</h1><br>
+      <button><a href="aeronautical.html">Explore</a></button></a>
+    </div>
+    
+    <div class="card"><a href="civil.html">
+      <img src="images/civil.jpg" alt="civil image">
+      <h1>Civil Engineering</h1><br>
+      <button><a href="civil.html">Explore</a></button></a>
+    </div>
+</div>
+</section>
+<section id="contactform">
+    <div class="contactform">
+        <h1>Contact Us</h1>
+        <div class="contact">
+        <form id="form" onsubmit="alert('Successfully Submitted!')" method="post">
+            <fieldset>
+                <label name="name"> Your Name</label><br>
+                <input type="text" id="name" placeholder="Enter your Name" required><br>
+                <label name="email">Email Address</label><br>
+                <input type="email" id="email" placeholder="Enter your Email" required><br>
+                <label name="message">Message</label><br>
+                <input type="textarea" id="message" placeholder="Message us" required><br><br>
+                <button type="submit">Submit</button>
+                 </fieldset>
+        </form>
+    </div></div></section>
+<script src=" https://cdnjs.cloudflare.com/ajax/libs/firebase/7.14.1-0/firebase.js"></script>
+<script src="script.js" ></script>
+</body>
+<footer>
+    <p> &copy; 2025 Copyright : IdeaPro.com</p>
+   
+</footer>
+</html>

@@ -1,0 +1,407 @@
+html {
+  font-size: 16px;
+}
+@media (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+}
+body{
+    background-color:lightblue;
+    margin: auto;
+}
+.nav{
+    background-color:blue;
+    display:flex; 
+    align-items: center;
+    top:0;
+    left:0;
+    width:100%;          
+}
+.nav .webname{
+    color:white;
+    font-size: 2rem;
+    margin-right:auto;
+}
+.nav a,ul,li{
+    text-decoration: none;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    color:white;
+    margin-left: 30px;
+    font-size: 25px;    }
+.nav a:hover{
+    color:black;
+}
+.nav a{
+  font-size: 1.2rem;
+  margin-left: 15px;
+}
+.about_section {
+  max-width: 1500px;
+  margin:  auto;
+  padding: 10px;
+}
+.about_inner {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start; 
+  gap: 2rem; 
+}
+.about_section img {
+  width: 100%; 
+  max-width: 600px;
+  height: auto;
+  border-radius: 30px;
+  border: solid blue 2px;
+  
+}
+.about_section img:hover {
+  transform: scale(1.1);
+}
+.about_section h1{
+    text-align: center;
+}
+.about_text p {
+  font-family:'Times New Roman', Times, serif;
+  font-size: 1.2em;
+  line-height: 1.5;
+}
+.webname img{
+    float:left;
+    width:60px;
+    height:auto; 
+    border-radius: 50%;
+    padding: 10px;
+    display:block;
+    max-width: 100%;
+          
+}
+.area h1{
+    color:black;
+    background-color: rgb(127, 255, 170);
+    text-align: center;
+}
+.cards{
+  display:flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top:20px;
+}
+.card{
+  width: 100%;
+ max-width: 350px;
+  background-color: bisque;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px blue;
+  margin: 20px;
+  padding-bottom: 20px;
+}
+.card img {
+  width: 100%;                
+  height: 200px;               
+  object-fit: contain;  
+  object-fit: cover;        
+  background-color: #fff;       
+  display: block;
+}
+.card a{
+  text-decoration: none;  
+}
+.card h1{
+  text-align: center;
+  color:black;
+}
+.card h1 a{
+  text-align: center;
+  color:black;
+}
+.card:hover{
+transform:scale(1.1);
+}
+.card button{
+padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #005fcc;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.15s;
+  display:block;
+  margin:1rem auto 0;
+}
+.card a{
+  color:white;
+}
+.contactform h1{
+    text-align: center;
+    color:black;
+    background-color: rgb(127, 255, 170);
+}
+.contact {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color:rgb(0, 195, 255);
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.contact fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+.contact label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: #333;
+}
+.contact input[type="text"],
+input[type="email"],
+input[type="textarea"] {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+.contact input[type="textarea"] {
+  min-height: 80px;
+  resize: vertical;
+}
+.contact button[type="submit"] {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #005fcc;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.15s;
+  display:block;
+  margin:1rem auto 0;
+}
+.contact button[type="submit"]:hover {
+  background-color: #004bb5;
+  transform: translateY(-1px);
+}
+footer{
+    background-color:blue;
+    color:white;
+    text-align: center;
+    padding:8px;
+    margin:auto;
+    font-size: 1.5rem;
+  }
+/* CSS for Computer_science.html*/  
+body.cs{
+  background-color:pink;
+  margin-top:auto;
+  }
+#cs_nav{
+background-color:rgb(169, 95, 212);
+color:black;
+text-align: center;
+padding:2px;
+}
+#cs_nav h1,h3{
+  font-style: italic;
+}
+#cs{
+  background-color:#911157;
+}
+/*css for electronics.html*/
+body.ece{
+  background-color: rgb(147, 216, 178);
+}
+.ece_nav{
+  background-color: grey;
+  color:rgb(32, 34, 178);
+  text-align: center;
+  padding: 2px;
+}
+#ece{
+  background-color: black;
+  color:white;
+}
+.carde{
+  width:100%;
+  max-width: 350px;
+  background-color: rgb(64, 150, 179);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 2px 4px rgb(161, 65, 21);
+  margin: 20px;
+  padding-bottom: 20px;
+}
+.carde img {
+  width: 100%;                
+  height: 200px;               
+  object-fit: contain;  
+  object-fit: cover;              
+  display: block;
+}
+.carde a{
+  text-decoration: none;  
+}
+.carde h1{
+  text-align: center;
+}
+.carde h1 a{
+  text-align: center;
+  color:white;
+}
+.carde:hover{
+transform:scale(1.1);
+}
+/*css for electricals.html*/
+.ee {
+  background-color: rgb(138, 226, 138);
+}
+.nav_ee{
+  margin:auto;
+  background-color:yellowgreen;
+  color:rgb(5, 59, 5);
+  padding:2px;
+}
+.nav_ee h1,h3{
+  text-align: center;
+  font-style: italic;
+  
+}
+#ee{
+  background-color: rgb(16, 114, 16);
+  color:wheat;
+}
+.cardg {
+  width:100%;
+  max-width: 350px;
+  background-color: rgb(16, 219, 16);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0px 4px 8px rgba(145, 17, 87, 0.5); 
+  margin: 20px;
+  padding-bottom: 20px;
+}
+.cardg:hover {
+  transform: scale(1.05);
+}
+.cardg img {
+  width: 100%;                
+  height: 200px;               
+  object-fit: contain;  
+  object-fit: cover;              
+  display: block;
+}
+.cardg a{
+  text-decoration: none;  
+}
+.cardg h1{
+  text-align: center;
+}
+.cardg h1 a{
+  text-align: center;
+  color:rgb(9, 29, 121);
+}
+.cardg:hover{
+transform:scale(1.1);
+}
+/*css for civil.html*/
+.nav_civil{
+  background-color: #005fcc;
+  color: white;
+  text-align: center;
+  padding:1px;
+  margin:0%;
+}
+#civil{
+  background-color: #0e428b;
+}
+/* css for mechanical.html*/
+.me{
+  background-color: #1E293B;
+}
+.nav_me{
+  background-color: #0F172A;
+  color:#F1F5F9;
+  text-align: center;
+  font-style: italic;
+  padding:2px;
+}
+#me{
+  background-color: #334155;
+  color:#F8FAFC;
+}
+/*css for aeronautical.html*/
+.aero{
+  background-color: #fdf6ec;
+}
+.nav_aero{
+  background-color: #08277c;
+  color:#FFFFFF;
+  padding: 2px;
+  text-align: center;
+  font-style: italic;
+}
+#aero{
+  background-color: #E5E9F0;
+  color:#1E3A8A;
+}
+/*Responsive Design*/
+@media (max-width: 1024px) {
+  .about_inner {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+.about_section img {
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+  }
+.nav .webname {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 768px) {
+.nav {
+    flex-direction: column;
+    text-align: center;
+    padding: 10px;
+  }
+.nav .webname {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+.nav a {
+    margin: 8px 0;
+    font-size: 1rem;
+  }
+.card, .carde, .cardg {
+    width: 95%;
+    max-width: 350px;
+  }
+.about_text p {
+    font-size: 1.1rem;
+    line-height: 1.4;
+  }
+}
+@media (max-width: 480px) {
+  .nav .webname {
+    font-size: 1.2rem;
+  }
+.nav a {
+    font-size: 0.9rem;
+  }
+.card h1 {
+    font-size: 1.2rem;
+  }
+}
